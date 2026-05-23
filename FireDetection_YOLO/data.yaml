@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['fire', 'smoke']
+
+roboflow:
+  workspace: yolofire-wbkwv
+  project: fire-detection-yolo-1gn9t
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolofire-wbkwv/fire-detection-yolo-1gn9t/dataset/2
